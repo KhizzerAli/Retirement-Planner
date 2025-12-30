@@ -1,0 +1,218 @@
+.planner-root {
+  min-height: 100vh;
+  padding: 24px;
+  background: radial-gradient(circle at top left, #1e293b, #020617);
+  color: #f9fafb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.planner-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.planner-header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.planner-subtitle {
+  margin: 4px 0 0;
+  color: #9ca3af;
+}
+
+.planner-header-right {
+  display: flex;
+  align-items: center;
+}
+
+.planner-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.3fr);
+  gap: 20px;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  font-size: 13px;
+  color: #e5e7eb;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.field-input {
+  border-radius: 8px;
+  border: 1px solid #4b5563;
+  padding: 8px 10px;
+  background: #020617;
+  color: #f9fafb;
+  font-size: 14px;
+}
+
+.field-input:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 0;
+  border-color: transparent;
+}
+
+.select-input {
+  padding-right: 28px;
+}
+
+.field-error {
+  color: #fecaca;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+.btn-secondary {
+  border-radius: 999px;
+  border: 1px solid #4b5563;
+  background: transparent;
+  color: #e5e7eb;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: rgba(148, 163, 184, 0.15);
+}
+
+.form-warning {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #f9a8d4;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.summary-card {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+.summary-card.highlight {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.4);
+}
+
+.summary-label {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.summary-value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.divider {
+  border-top: 1px dashed #374151;
+  margin: 18px 0 12px;
+}
+
+.scenario-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.scenario-card {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(17, 24, 39, 0.95);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+.scenario-card h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9ca3af;
+}
+
+.scenario-label {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.scenario-number {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.muted-text {
+  color: #9ca3af;
+}
+
+.muted-text.small {
+  font-size: 12px;
+}
+
+.muted-text.xsmall {
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .planner-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .planner-root {
+    padding: 16px;
+  }
+
+  .planner-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
